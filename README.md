@@ -19,7 +19,7 @@ Validate any example against the schema:
 npx @e-facture-dz/validator invoices/minimal-invoice.json
 
 # Using ajv CLI
-npx ajv validate -s ../spec/schemas/fatoura-dz-1.0.schema.json -d invoices/minimal-invoice.json
+npx ajv validate -s ../spec/schemas/efacture-dz-1.0.schema.json -d invoices/minimal-invoice.json
 ```
 
 ## Related

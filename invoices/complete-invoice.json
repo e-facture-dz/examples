@@ -1,6 +1,6 @@
 {
-  "$schema": "https://e-facture-dz.github.io/spec/schemas/fatoura-dz-1.0.schema.json",
-  "fatoura": {
+  "$schema": "https://e-facture-dz.github.io/spec/schemas/efacture-dz-1.0.schema.json",
+  "efacture": {
     "version": "1.0",
     "type": "invoice",
     "id": "FAT-2024-001234",
