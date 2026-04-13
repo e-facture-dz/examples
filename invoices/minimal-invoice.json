@@ -1,0 +1,60 @@
+{
+  "$schema": "https://e-facture-dz.github.io/spec/schemas/fatoura-dz-1.0.schema.json",
+  "fatoura": {
+    "version": "1.0",
+    "type": "invoice",
+    "id": "FAT-2024-000001",
+    "issueDate": "2024-06-15",
+    "currency": "DZD",
+
+    "seller": {
+      "name": "Acme Software SARL",
+      "nif": "000016000000001",
+      "address": {
+        "street": "123 Rue Didouche Mourad",
+        "city": "Alger",
+        "country": "DZ"
+      }
+    },
+
+    "buyer": {
+      "name": "TechCorp EURL",
+      "nif": "000031000000099",
+      "address": {
+        "street": "45 Boulevard de l'ALN",
+        "city": "Oran",
+        "country": "DZ"
+      }
+    },
+
+    "lines": [
+      {
+        "description": "Licence logiciel annuelle",
+        "amountBeforeTax": 100000.00,
+        "taxes": [
+          {
+            "code": "TVA_19",
+            "rate": 19,
+            "amount": 19000.00
+          }
+        ],
+        "total": 119000.00
+      }
+    ],
+
+    "totals": {
+      "totalBeforeTax": 100000.00,
+      "taxes": [
+        {
+          "code": "TVA_19",
+          "name": "TVA Taux Normal",
+          "base": 100000.00,
+          "rate": 19,
+          "amount": 19000.00
+        }
+      ],
+      "totalTax": 19000.00,
+      "total": 119000.00
+    }
+  }
+}

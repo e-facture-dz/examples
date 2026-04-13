@@ -1,0 +1,68 @@
+{
+  "$schema": "https://e-facture-dz.github.io/spec/schemas/fatoura-dz-1.0.schema.json",
+  "fatoura": {
+    "version": "1.0",
+    "type": "credit_note",
+    "id": "AVO-2024-000045",
+    "issueDate": "2024-07-01",
+    "currency": "DZD",
+    "language": "fr",
+
+    "seller": {
+      "name": "Acme Software SARL",
+      "legalForm": "SARL",
+      "nif": "000016000000001",
+      "registrations": {
+        "rc": "16/00-0012345B99"
+      },
+      "address": {
+        "street": "123 Rue Didouche Mourad",
+        "city": "Alger",
+        "postalCode": "16000",
+        "state": "Alger",
+        "country": "DZ"
+      }
+    },
+
+    "buyer": {
+      "name": "TechCorp EURL",
+      "legalForm": "EURL",
+      "nif": "000031000000099",
+      "address": {
+        "street": "45 Boulevard de l'ALN",
+        "city": "Oran",
+        "postalCode": "31000",
+        "state": "Oran",
+        "country": "DZ"
+      }
+    },
+
+    "lines": [
+      {
+        "description": "Avoir sur facture FAT-2024-001234 - Formation utilisateur annulée",
+        "amountBeforeTax": 10000.00,
+        "taxes": [
+          { "code": "TVA_19", "rate": 19, "amount": 1900.00 }
+        ],
+        "total": 11900.00
+      }
+    ],
+
+    "totals": {
+      "totalBeforeTax": 10000.00,
+      "taxes": [
+        {
+          "code": "TVA_19",
+          "name": "TVA Taux Normal",
+          "base": 10000.00,
+          "rate": 19,
+          "amount": 1900.00
+        }
+      ],
+      "totalTax": 1900.00,
+      "total": 11900.00
+    },
+
+    "notes": "Avoir émis suite à l'annulation de la formation prévue le 20/06/2024. Réf. facture originale: FAT-2024-001234."
+  }
+}
